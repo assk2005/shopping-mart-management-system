@@ -1,69 +1,136 @@
-# Shopping Mart Management System
+~# Shopping Mart Management System
 
-A full-featured desktop-based Shopping Mart Management System developed using Python, Tkinter, and MySQL.  
-The application simulates a real-world retail POS system with inventory management, billing, reporting, and printable invoices.
-
----
-
-## Features
-
-- User authentication (Login system)
-- Product and inventory management
-- Customer management
-- POS-style billing system
-- Live cart and stock validation
-- GST calculation
-- Printable PDF invoice with shop logo and bill number
-- Auto-open invoice after billing
-- Sales reports and analytics (daily, monthly, best-selling products)
-- Modern full-screen desktop UI
+A complete **Shopping Mart Management System** designed to manage products, users, orders, and billing efficiently.  
+This project is suitable for academic submissions as well as practical learning of full‑stack and database-backed applications.
 
 ---
 
-## Tech Stack
+## 📌 Features
 
-- Python
-- Tkinter (GUI)
-- MySQL (Database)
-- ReportLab (PDF invoice generation)
+- User authentication (Admin / Customer)
+- Product management (Add, Update, Delete, View)
+- Category management
+- Cart and order handling
+- Billing & invoice generation
+- Database integration
+- Clean and modular project structure
 
 ---
 
-## Project Structure
+## 🛠️ Tech Stack
+
+- **Frontend:** HTML, CSS, JavaScript  
+- **Backend:** (mention your backend – PHP / Node.js / Python / Java, etc.)
+- **Database:** MySQL  
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+## 📂 Project Structure
 
 ```
-shopping-mart-management/
-│
-├── ui/
-│ ├── login_ui.py
-│ ├── products_ui.py
-│ ├── customers_ui.py
-│ ├── billing_ui.py
-│ └── reports_ui.py
-│
-├── services/
-│ ├── auth_service.py
-│ ├── product_service.py
-│ ├── customer_service.py
-│ ├── billing_service.py
-│ └── invoice_service.py
+Shopping-Mart-Management/
 │
 ├── database/
-│ └── db_connection.py
+│   └── shopping_mart.sql
 │
-├── database.sql
-├── logo.png
-├── main.py
-├── requirements.txt
+├── src/
+│   ├── controllers/
+│   ├── models/
+│   ├── views/
+│
+├── assets/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
 ├── .gitignore
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
 ---
 
-## Setup Instructions
+## 🗄️ Database Setup
 
-### 1. Clone the Repository
+1. Open **phpMyAdmin** or MySQL CLI  
+2. Create a new database:
+   ```sql
+   CREATE DATABASE shopping_mart;
+   ```
+3. Import the SQL file:
+   ```
+   database/shopping_mart.sql
+   ```
+4. Update database credentials in your configuration file.
 
-```bash
-git clone https://github.com/your-username/shopping-mart-management.git
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/shopping-mart-management.git
+   ```
+2. Move into the project directory:
+   ```bash
+   cd shopping-mart-management
+   ```
+3. Configure database connection.
+4. Start the server (XAMPP / WAMP / Node / Python as applicable).
+5. Open browser and visit:
+   ```
+   http://localhost/shopping-mart-management
+   ```
+
+---
+
+## 🚫 .gitignore (Already Included)
+
+```
+node_modules/
+.env
+*.log
+dist/
+__pycache__/
+```
+
+---
+
+## 🧪 Sample Login Credentials
+
+**Admin**
+- Username: admin
+- Password: admin123
+
+**Customer**
+- Username: user
+- Password: user123
+
+---
+
+## 🎯 Learning Outcomes
+
+- CRUD operations
+- Database connectivity
+- MVC architecture
+- Authentication & authorization
+- Real‑world project structuring
+
+---
+
+## 📄 License
+
+This project is for educational purposes only.  
+Feel free to modify and enhance it.
+
+---
+
+## 👤 Author
+
+**ASSK**  
+CSE (AI & ML) – Graphic Era University  
+
+---
+
+If you like this project, don’t forget to star the repository!
